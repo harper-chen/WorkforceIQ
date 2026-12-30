@@ -37,7 +37,7 @@ The app never promotes, transfers, hires or rejects anyone. It brings scattered 
 
 I designed and built WorkforceIQ on my own, from the data model to the interface, using AI coding assistants along the way, for example to help write the automated tests:
 
-- **A relational database of 14 tables** (employees, skills, roles, training, career interests, openings, future demand), filled with synthetic data for 100 employees, 16 roles, 98 skills and 67 training programs, with integrity checks on every rebuild.
+- **A relational database of 14 tables** (employees, skills, roles, training, career interests, openings, future demand), filled with synthetic data for 100 employees, 16 roles, 98 skills and 67 training programs, with integrity checks on every rebuild (added at the suggestion of an AI coding assistant and with its help).
 - **Transparent matching and readiness rules** written in SQL and Python, kept separate from the interface so each rule can be tested on its own.
 - **Three workspaces in Streamlit** for employees, managers and HR, with privacy rules enforced in the database queries.
 - **111 automated tests** that run on every push (Python 3.11 and 3.12), including hand-worked examples for the matching math and every readiness threshold at its boundary.
